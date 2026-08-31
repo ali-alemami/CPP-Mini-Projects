@@ -10,3 +10,13 @@ A repository showcasing smaller, multi-file C++ console applications focused on 
 * **Description:** A randomized arithmetic quiz generator.
 * **Technical Details:** Uses `enum` structures to tightly control difficulty settings (Easy, Medium, Hard, Mix) and operation types (Add, Sub, Mul, Div).
 * **Logic:** Leverages `<cstdlib>` (`rand()`) with custom algorithms to bound random numbers dynamically based on user-selected difficulty tiers.
+
+### 📂 Directory Structure
+```text
+CPP-Mini-Projects/
+├── Math-Quiz-Game/
+│   ├── main.cpp
+│   ├── QuizLogic.cpp
+│   └── QuizLogic.h
+└── README.md
+```
